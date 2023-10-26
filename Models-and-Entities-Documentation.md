@@ -1,5 +1,3 @@
-# Awaazo's Models and Entities Documentation
-
 <details>
 <summary>Podcast</summary>
 
