@@ -84,9 +84,7 @@
 
 | Attribute      | Type    | Relationship      | Optional | Unique | Description                      |
 |----------------|---------|-------------------|----------|--------|----------------------------------|
-| id             | `int`   |                   | ❌
-
-        | ✅      | Unique identifier for the user   |
+| id             | `int`   |                   | ❌       | ✅      | Unique identifier for the user   |
 | username       | `string`|                   | ❌        | ✅      | Username of the user             |
 | email          | `string`|                   | ❌        | ✅      | Email of the user                |
 | password       | `string`|                   | ❌        | ❌      | Password of the user             |
