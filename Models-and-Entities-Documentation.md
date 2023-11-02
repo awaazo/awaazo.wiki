@@ -75,7 +75,6 @@
 | episodeId      | `int`   | M:1 with Episode  | ❌        | ❌      | ID of the episode the section is part of|
 | title          | `string`|                   | ✅        | ❌      | Title of the section             |
 | timestamp      | `int`   |                   | ✅        | ❌      | Timestamp of the section         |
-| duration       | `int`   |                   | ✅        | ❌      | Duration of the section          |
 
 </details>
 
