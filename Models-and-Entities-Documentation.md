@@ -60,6 +60,8 @@
 
 | Attribute      | Type    | Relationship      | Optional | Unique | Description                      |
 |----------------|---------|-------------------|----------|--------|----------------------------------|
+| id             | `int`   |                   | ✅        | ✅      | Unique identifier for the bookmark|
+| episodeId | `int`   | M:1 with Episode  | ❌        | ❌      | ID of the episode the bookmark is part of|
 | title          | `string`|                   | ✅        | ❌      | Title of the bookmark           |
 | note           | `string`|                   | ✅        | ❌      | Note for the bookmark           |
 | timestamp      | `int`   |                   | ✅        | ❌      | Timestamp of the bookmark       |
