@@ -1,4 +1,3 @@
-## Tech Stack
 
 ### Frontend:
 - **Next.js**: Leveraging its server-side rendering (SSR), SEO optimization, and file-system routing capabilities. Additionally, we'll be utilizing TypeScript for type safety and enhanced developer experience.
